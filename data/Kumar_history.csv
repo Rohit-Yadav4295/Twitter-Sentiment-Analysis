@@ -1,0 +1,24 @@
+text,predicted_sentiment,fine_grained_sentiment
+Kumar is a piece of shit,Negative,Negative
+Rabins is a beautiful boy,Positive,Positive
+Rabins is  a grey guy.,Neutral,Neutral
+I love the new iPhone! It's amazing 😍,Very Positive,Very Positive
+This is the worst movie I've ever seen.,Very Negative,Very Negative
+Feeling happy and excited today!,Very Positive,Very Positive
+I'm so tired of all the traffic 😡,Negative,Negative
+Great job team! We did it!,Very Positive,Very Positive
+I can't believe how bad the service was 😤,Negative,Positive
+Life is beautiful and full of surprises,Positive,Very Positive
+I'm disappointed with the latest update,Negative,Negative
+Had a fantastic day at the park,Positive,Positive
+This restaurant is horrible! Never coming back,Negative,Negative
+Wow! What an incredible performance!,Positive,Very Positive
+I'm feeling sad and lonely today,Negative,Very Negative
+Absolutely thrilled with my exam results!,Neutral,Positive
+I hate when it rains all day 😞,Negative,Negative
+The concert last night was mind-blowing!,Neutral,Neutral
+Traffic jam ruined my morning 😠,Negative,Negative
+So grateful for all my friends and family,Very Positive,Very Positive
+The product broke on the first use! Terrible,Negative,Very Negative
+Excited for the weekend getaway!,Positive,Positive
+"My package never arrived, very upset!",Negative,Positive
